@@ -60,6 +60,8 @@ jobs:
 
       - name: Build and Run DevContainer Task
         uses: devcontainers/ci@v0.3
+        env:
+          BUILDX_BAKE_ENTITLEMENTS_FS: '0'
         with:
           configFile: .devcontainer/devcontainer.json
           runCmd: |
